@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "releasemesh"
+version = "0.1.0"
+description = "ReleaseMesh: admissibility + rollout gate for robot OS releases, with an append-ready content-hashed ledger entry."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "IdeaFirst" }]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["robotics", "ota", "release", "ledger", "audit", "recall", "safety"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/sadpig70/releasemesh"
+Repository = "https://github.com/sadpig70/releasemesh"
+Issues = "https://github.com/sadpig70/releasemesh/issues"
+
+[project.scripts]
+releasemesh = "releasemesh.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,18 @@
+{
+  "project": "ReleaseMesh",
+  "mode": "full-cycle",
+  "source_idea": "IDEA-007",
+  "summary": {
+    "done": 7,
+    "total": 7
+  },
+  "nodes": {
+    "CreateStructure": "done",
+    "WritePGFDesign": "done",
+    "ImplementCore": "done",
+    "AddExamples": "done",
+    "AddTests": "done",
+    "RunVerification": "done",
+    "WriteReports": "done"
+  }
+}
